@@ -1,14 +1,3 @@
-Members:
-De Dios, Niño Lewis
-Geraldez, Markangelo
-Camu jr., Edgar
-Trinidad, Kyla
-Vistar, Miguela
-Sales, Jared
-Jebb
-
-Title: Integrated digital notice board and equipment tracker
-
 Objectives
 Equipment management - To track equipment such as HDMI, remote, and etc.
 Campus Broadcast and event notices - Provide a digitalized bulletin board to publish event announcements, dates, schedules for student and faculty visibility.
