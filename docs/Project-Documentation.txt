@@ -1,1 +1,22 @@
+Members:
+De Dios, Niño Lewis
+Geraldez, Markangelo
+Camu jr., Edgar
+Trinidad, Kyla
+Vistar, Miguela
+Sales, Jared
+Jebb
+
+Title: Integrated digital notice board and equipment tracker
+
+Objectives
+Equipment management - To track equipment such as HDMI, remote, and etc.
+Campus Broadcast and event notices - Provide a digitalized bulletin board to publish event announcements, dates, schedules for student and faculty visibility.
+Lost and found portal - Maintain an active registry of misplaced items and where it was seen.
+Maintenance awareness - Display current facility updates, equipment repairs, and ongoing maintenance.
+
+Primary users
+Students - Students will benefit from this to know if the equipment is available, view upcoming events on the announcement or notice board, view their lost item within the campus if it is found
+Faculty/staff - They can post whether it is an upcoming event or a lost item has been found
+Administration - They can approve whether if they should approve the request or not 
 
